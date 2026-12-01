@@ -224,8 +224,7 @@ export default function Home() {
               artistic perspective through another
               classical dance tradition. She completed
               her Kinkini Pooje under Smt. Manasi
-              Raghunandan and pursued advanced training
-              under Guru Smt. Anushree Padmanabha.
+              Raghunandan.
             </p>
 
             <p>
