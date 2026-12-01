@@ -225,6 +225,7 @@ export default function Home() {
               classical dance tradition. She completed
               her Kinkini Pooje under Smt. Manasi
               Raghunandan.
+              
             </p>
 
             <p>
